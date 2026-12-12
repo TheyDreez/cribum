@@ -18,6 +18,18 @@
 
 </div>
 
+## English summary
+
+CRIBUM is a medication safety platform built around one idea: a vision model can read a medication label, but it should not be the thing that decides whether a dose is safe. The probabilistic part is kept separate from a deterministic rules engine that makes the safety call.
+
+What is in this repository:
+
+- **Deterministic core in Python, zero dependencies** (`cribum_core.py`): GS1 DataMatrix parser following ANVISA RDC 319 (GTIN-14 validation, expiry rules, batch and serial numbers), a Portuguese LASA engine that flags look-alike sound-alike drug names with phonetic matching, Levenshtein distance, Tall Man lettering and dose divergence locks, and a Merkle tree audit log (RFC 6962) that detects tampering down to a single changed byte.
+- **Offline-first mobile prototype** (`simulator.html`): a PWA with camera scanning, native voice alerts and four clinical test scenarios, designed for accessibility (WCAG 2.2 AAA, Okabe-Ito palette at 9.4:1 contrast).
+- **Live demo:** https://theydreez.github.io/cribum/simulator.html
+
+The design question behind the project is where deterministic guardrails actually protect patients and where they only add friction. The detailed documentation below is in Portuguese.
+
 ---
 
 ## 🎬 Demonstração Oficial (Vídeo e Teste Interativo Online)
