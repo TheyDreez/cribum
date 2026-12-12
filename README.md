@@ -181,5 +181,5 @@ Consulte o arquivo [`LICENSE`](LICENSE) para as condições completas.
 <div align="center">
 Desenvolvido por <b>André Rogério da Silva Filho</b><br>
 <i>Tecnologia a serviço da integridade humana e da segurança de quem cuida.</i><br>
-Contato: <a href="https://www.linkedin.com/in/andre-silvaf">LinkedIn</a> | <a href="https://github.com/TheyDreez">GitHub</a>
+Contato: <a href="https://www.linkedin.com/in/andré-silvaf">LinkedIn</a> | <a href="https://github.com/TheyDreez">GitHub</a>
 </div>
